@@ -4,7 +4,7 @@
   "description": "Manage your Crossly listings, inventory, offers, orders and sales across 40+ marketplaces from Cursor, through Crossly's hosted MCP server.",
   "version": "1.0.0",
   "author": { "name": "Crossly", "email": "support@crossly.net" },
-  "homepage": "https://crossly.net/docs/mcp",
+  "homepage": "https://crossly.net/docs/mcp-agent",
   "repository": "https://github.com/crossly-dev/crossly-cursor-plugin",
   "license": "MIT",
   "keywords": ["crossly", "reselling", "ecommerce", "marketplaces", "ebay", "poshmark", "mercari", "depop", "etsy", "shopify", "inventory", "mcp"],

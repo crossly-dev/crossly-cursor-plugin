@@ -40,7 +40,7 @@ The same tools run locally with a personal access token:
 }
 ```
 
-Source and docs: https://github.com/crossly-dev/crossly-mcp · https://crossly.net/docs/mcp
+Source and docs: https://github.com/crossly-dev/crossly-mcp · https://crossly.net/docs/mcp-agent
 
 ## Support, privacy and terms
 
