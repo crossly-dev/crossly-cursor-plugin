@@ -10,6 +10,6 @@ description: Crosspost an existing Crossly listing to more marketplaces, checkin
 3. Ask which marketplaces to add. Only offer marketplaces the store has connected.
 4. Check for missing required fields (category, size, condition, brand). Fill gaps with `listing_magic_fill` only if the
    user agrees, then `update_listing`.
-5. Confirm, then call `crosspost_listing`. For many listings, use `list_bulk_crosspost` and poll
-   `list_bulk_check_status`.
+5. Confirm, then call `crosspost_listing`. For many listings, use `bulk_crosspost_listings` and poll
+   `bulk_check_listing_status`.
 6. Report each marketplace's result. A failed marketplace keeps its error message; offer to fix and retry it.
