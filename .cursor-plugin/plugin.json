@@ -1,13 +1,13 @@
 {
   "name": "crossly",
   "displayName": "Crossly",
-  "description": "Manage your Crossly listings, inventory, offers, orders and sales across 40+ marketplaces from Cursor, through Crossly's hosted MCP server.",
-  "version": "1.0.0",
+  "description": "Run your Crossly store from Cursor: crosspost to 40+ marketplaces, sales reports and offers via Crossly's hosted MCP server. Some tools (Magic List, suggested replies) send item photos, listing details or messages to an AI model run not by Crossly but by the AI provider set for the seller's account: OpenAI, Anthropic, Google, Groq, OpenRouter, xAI, Together AI or their own endpoint.",
+  "version": "1.1.0",
   "author": { "name": "Crossly", "email": "support@crossly.net" },
   "homepage": "https://crossly.net/docs/mcp-agent",
   "repository": "https://github.com/crossly-dev/crossly-cursor-plugin",
   "license": "MIT",
-  "keywords": ["crossly", "reselling", "ecommerce", "marketplaces", "ebay", "poshmark", "mercari", "depop", "etsy", "shopify", "inventory", "mcp"],
+  "keywords": ["crossly", "reselling", "crosslisting", "ecommerce", "marketplaces", "ebay", "poshmark", "mercari", "depop", "etsy", "shopify", "inventory", "mcp"],
   "logo": "assets/logo.svg",
   "mcpServers": "./mcp.json"
 }
